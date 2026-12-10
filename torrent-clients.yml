@@ -2,7 +2,6 @@ payload:
   - PROCESS-NAME-REGEX,(?i).*AstrumPlay.*
   - PROCESS-NAME-REGEX,(?i).*GameCenter.*
   - PROCESS-NAME-REGEX,(?i).*torrent.*
-  - PROCESS-NAME,Seena.exe
   - PROCESS-NAME,hg64.exe
   - PROCESS-NAME,GameCenter.exe
   - PROCESS-NAME,AstrumPlay.exe
